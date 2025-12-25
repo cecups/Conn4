@@ -1,4 +1,4 @@
-# all-oh-all
+# misawa
 ![画像](/ikkatsu.webp)  
 斧、つるはし、シャベル、はさみ、クワでの一括破壊が出来るようにするデータパックです。  
 # 特徴
@@ -7,7 +7,7 @@
 ・耐久力、幸運、シルクタッチエンチャントに対応  
 ・掘ったブロックを自動で回収
 # ダウンロード/設定
-右の[Releases](https://github.com/hatimitsu888/all-oh-all/releases)から最新バージョンをDLしてください。  
+右の[Releases](https://github.com/hatimitsu888/misawa/releases)から最新バージョンをDLしてください。  
 ワールドにデータパックを導入したらコマンド`/trigger all_setting`を打って設定を開いてください。  
 ## 設定
 一般用設定ページ  
