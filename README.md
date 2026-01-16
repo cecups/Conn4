@@ -1,4 +1,4 @@
-# basic_algorithms_a
+# NextSunnyDay
 ![画像](/ikkatsu.webp)  
 斧、つるはし、シャベル、はさみ、クワでの一括破壊が出来るようにするデータパックです。  
 # 特徴
